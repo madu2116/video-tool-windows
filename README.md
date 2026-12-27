@@ -103,10 +103,11 @@ Muốn gỡ app: tắt app rồi xoá cả thư mục, nhớ chép video ra trư
 
 ## Liên hệ
 
+- Trong app, bấm **Nhắn Madu** ở góc phải dưới trang tải video (từ bản 1.0.3). Chat ẩn danh, câu trả lời hiện ngay trong ô chat.
 - Email: [lienhe@madu.id.vn](mailto:lienhe@madu.id.vn)
 - Báo lỗi công khai: mục [Issues](https://github.com/madu2116/video-tool-windows/issues). Ai cũng đọc được mục này.
 
-Đừng gửi cookie, mật khẩu hay thư mục `data`, dù qua email hay Issues.
+Đừng gửi cookie, mật khẩu hay thư mục `data`, dù qua chat, email hay Issues.
 
 ## Giấy phép
 
