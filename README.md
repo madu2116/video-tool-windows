@@ -15,17 +15,21 @@ Máy cần có: Windows 10 hoặc 11 bản 64-bit, Microsoft Edge hoặc Chrome,
 ## Mở app
 
 1. Bấm chuột phải vào `VideoTool.zip`, chọn **Extract All** (Giải nén tất cả), chọn một thư mục dễ nhớ, ví dụ `D:\VideoTool`. Đừng chạy ngay trong file zip.
-2. Vào thư mục vừa giải nén, bấm đúp `VideoTool.exe`.
+2. Vào thư mục vừa giải nén, mở app bằng **một trong hai cách** dưới đây. Cả hai mở cùng một app.
+
+| | Cách 1: `VideoTool.exe` | Cách 2: `Mo Video Tool.vbs` |
+|---|---|---|
+| Khi nào dùng | Thử cách này trước | Khi máy chặn hẳn file exe |
+| Cách mở | Bấm đúp `VideoTool.exe` | Bấm đúp `Mo Video Tool.vbs` |
+| Windows hỏi | Bảng xanh "Windows protected your PC": bấm **More info**, rồi **Run anyway** | Có bảng hỏi mở file thì bấm **Open** (Mở) |
+
+Bảng xanh không có nút **Run anyway** là máy đang bật Smart App Control: dùng cách 2. Nếu máy ẩn đuôi file, hai file hiện tên là `VideoTool` và `Mo Video Tool`.
+
 3. Trang tải video tự mở trong trình duyệt. Cứ để cửa sổ nhỏ này mở trong lúc dùng:
 
 <img src="images/cua-so.png" width="398" alt="Cửa sổ Video Tool với ba nút: Mở trang tải video, Mở thư mục video, Tắt Video Tool">
 
-**Windows cảnh báo** vì app chưa có chữ ký số:
-
-- Bảng xanh "Windows protected your PC": bấm **More info**, rồi **Run anyway**.
-- Bị chặn hẳn, không có nút Run anyway (máy bật Smart App Control): bấm đúp `Mo Video Tool.vbs` thay cho file exe.
-
-Chỉ làm vậy với file tải từ trang này. Mã SHA-256 của file zip nằm ở trang [Releases](https://github.com/madu2116/video-tool-windows/releases).
+Windows cảnh báo vì app chưa có chữ ký số. Chỉ bấm cho chạy với file tải từ trang này. Mã SHA-256 của file zip nằm ở trang [Releases](https://github.com/madu2116/video-tool-windows/releases).
 
 ## Tải video
 
