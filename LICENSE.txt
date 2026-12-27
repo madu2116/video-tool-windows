@@ -31,6 +31,10 @@ phát sinh từ việc dùng app.
 Vi phạm điều 2 thì quyền sử dụng chấm dứt ngay, và bạn phải xoá mọi bản sao của app.
 Điều nào trái với quyền mà luật bắt buộc dành cho bạn thì điều đó không áp dụng, các điều còn lại vẫn có hiệu lực.
 
+6. LIÊN HỆ
+Xin phép hoặc hỏi về giấy phép: lienhe@madu.id.vn
+Trang của app: https://github.com/madu2116/video-tool-windows
+
 Bản tiếng Việt là bản chính. Bản tiếng Anh dưới đây để tham khảo.
 
 ----------------------------------------------------------------------
@@ -61,3 +65,6 @@ You may ask an AI how to use the app or what an on-screen error message means.
 
 5. TERMINATION. Breaking section 2 ends your right to use the app at once, and you must delete all copies. A term that
    conflicts with rights the law guarantees you does not apply; the rest stays in effect.
+
+6. CONTACT. Permission requests and license questions: lienhe@madu.id.vn
+   App page: https://github.com/madu2116/video-tool-windows

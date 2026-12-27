@@ -4,12 +4,14 @@ Dán link, bấm một nút, lấy video về máy. Không phải cài đặt, k
 
 **[Tải VideoTool.zip](https://github.com/madu2116/video-tool-windows/releases/latest/download/VideoTool.zip)** (khoảng 315 MB)
 
-Máy cần có: Windows 10 hoặc 11 bản 64-bit, Microsoft Edge hoặc Chrome, khoảng 1 GB trống.
+Máy cần có: Windows 10 hoặc 11 bản 64-bit, Microsoft Edge hoặc Chrome, khoảng 2 GB trống.
 
 - [Mở app](#mở-app)
 - [Tải video](#tải-video)
 - [Trang bắt đăng nhập: gửi cookie](#trang-bắt-đăng-nhập-gửi-cookie)
+- [Cập nhật](#cập-nhật)
 - [Khi gặp lỗi](#khi-gặp-lỗi)
+- [Liên hệ](#liên-hệ)
 - [Giấy phép](#giấy-phép)
 
 ## Mở app
@@ -81,6 +83,12 @@ Quay lại app, dán link. Dòng dưới ô link ghi **Sẽ dùng cookie** là �
 - Nên dùng tài khoản phụ: tải quá nhiều có thể khiến trang khoá tài khoản.
 - Không dùng nữa thì bấm **Xóa** ở mục Cookie đăng nhập. Lỡ để lộ thì đăng xuất khỏi trang đó và đổi mật khẩu.
 
+## Cập nhật
+
+Khi mở, app tự hỏi trang này xem có bản mới không. Có thì trang tải video và cửa sổ nhỏ hiện nút **Cập nhật**: bấm một lần, app tải phần đã đổi rồi tự mở lại. Video và cookie giữ nguyên. Đang tải video thì app chờ tải xong mới cập nhật.
+
+**Đang dùng bản 1.0.0:** bản đó chưa có nút Cập nhật, nên cần tải lại file zip một lần. Tắt app cũ, giải nén bản mới vào thư mục khác, rồi chuyển thư mục `data` từ thư mục cũ sang thư mục mới để giữ video và cookie.
+
 ## Khi gặp lỗi
 
 | Hiện tượng | Cách xử lý |
@@ -93,7 +101,12 @@ Quay lại app, dán link. Dòng dưới ô link ghi **Sẽ dùng cookie** là �
 
 Muốn gỡ app: tắt app rồi xoá cả thư mục, nhớ chép video ra trước.
 
-Báo lỗi ở mục [Issues](https://github.com/madu2116/video-tool-windows/issues). Đừng dán cookie, mật khẩu hay link riêng tư vào đó, vì ai cũng đọc được.
+## Liên hệ
+
+- Email: [lienhe@madu.id.vn](mailto:lienhe@madu.id.vn)
+- Báo lỗi công khai: mục [Issues](https://github.com/madu2116/video-tool-windows/issues). Ai cũng đọc được mục này.
+
+Đừng gửi cookie, mật khẩu hay thư mục `data`, dù qua email hay Issues.
 
 ## Giấy phép
 
