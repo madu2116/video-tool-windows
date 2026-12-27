@@ -1,0 +1,100 @@
+# Video Tool cho Windows
+
+Dán link, bấm một nút, lấy video về máy. Không phải cài đặt, không cần biết code.
+
+**[Tải VideoTool.zip](https://github.com/madu2116/video-tool-windows/releases/latest/download/VideoTool.zip)** (khoảng 315 MB)
+
+Máy cần có: Windows 10 hoặc 11 bản 64-bit, Microsoft Edge hoặc Chrome, khoảng 1 GB trống.
+
+- [Mở app](#mở-app)
+- [Tải video](#tải-video)
+- [Trang bắt đăng nhập: gửi cookie](#trang-bắt-đăng-nhập-gửi-cookie)
+- [Khi gặp lỗi](#khi-gặp-lỗi)
+- [Giấy phép](#giấy-phép)
+
+## Mở app
+
+1. Bấm chuột phải vào `VideoTool.zip`, chọn **Extract All** (Giải nén tất cả), chọn một thư mục dễ nhớ, ví dụ `D:\VideoTool`. Đừng chạy ngay trong file zip.
+2. Vào thư mục vừa giải nén, bấm đúp `VideoTool.exe`.
+3. Trang tải video tự mở trong trình duyệt. Cứ để cửa sổ nhỏ này mở trong lúc dùng:
+
+<img src="images/cua-so.png" width="398" alt="Cửa sổ Video Tool với ba nút: Mở trang tải video, Mở thư mục video, Tắt Video Tool">
+
+**Windows cảnh báo** vì app chưa có chữ ký số:
+
+- Bảng xanh "Windows protected your PC": bấm **More info**, rồi **Run anyway**.
+- Bị chặn hẳn, không có nút Run anyway (máy bật Smart App Control): bấm đúp `Mo Video Tool.vbs` thay cho file exe.
+
+Chỉ làm vậy với file tải từ trang này. Mã SHA-256 của file zip nằm ở trang [Releases](https://github.com/madu2116/video-tool-windows/releases).
+
+## Tải video
+
+1. Dán link vào ô, bấm **Tải video**. Dán được nhiều link một lúc.
+2. Xong thì xem ngay ở mục **Video mới tải**, hoặc bấm **Mở thư mục video** ở cửa sổ nhỏ. File nằm trong `data\downloads\public` của thư mục app.
+3. Dùng xong bấm **Tắt Video Tool**. Chỉ đóng trang web thì app vẫn chạy.
+
+<img src="images/dan-link.png" width="640" alt="Ô dán link và nút Tải video">
+
+## Trang bắt đăng nhập: gửi cookie
+
+Cookie là dấu hiệu cho trang web biết bạn đã đăng nhập. Gửi cookie vào app thì app tải được những video mà tài khoản của bạn xem được. Video công khai không cần phần này.
+
+Bước 1 đến 3 chỉ làm một lần.
+
+### Bước 1. Tải tiện ích từ chính app
+
+Ở trang tải video, kéo tới mục **Cookie đăng nhập**, bấm **Cách gửi cookie**, rồi bấm **Tải tiện ích**. Giải nén vào một thư mục cố định. Đừng xoá hay chuyển thư mục đó, vì trình duyệt chạy tiện ích từ đấy.
+
+<img src="images/cookie-1.png" width="640" alt="Mục Cookie đăng nhập, link Tải tiện ích được khoanh đỏ">
+
+### Bước 2. Thêm tiện ích vào trình duyệt
+
+1. Gõ `chrome://extensions` vào thanh địa chỉ (Edge thì gõ `edge://extensions`), nhấn Enter.
+2. Bật **Chế độ dành cho nhà phát triển** (Developer mode).
+3. Bấm **Tải tiện ích đã giải nén** (Load unpacked), chọn thư mục `gui-cookie-video-tool`. Báo thiếu manifest là đang chọn nhầm thư mục bên ngoài: vào thêm một lớp.
+
+<img src="images/cookie-2.png" width="800" alt="Trang tiện ích của Chrome, hai nút cần bấm được khoanh đỏ">
+
+### Bước 3. Ghim nút tiện ích
+
+Bấm biểu tượng mảnh ghép ở góc trên bên phải trình duyệt, tìm **Gửi cookie vào Video Tool**, bấm hình chiếc ghim bên cạnh.
+
+### Bước 4. Mở trang đã đăng nhập, bấm nút
+
+1. Mở Video Tool và để app chạy.
+2. Mở trang có video, đăng nhập như bình thường.
+3. Bấm nút tiện ích. Lần đầu ở mỗi trang, trình duyệt hỏi quyền: bấm **Cho phép**.
+
+Nút hiện **OK** là đã gửi xong. Hiện dấu **!** là chưa gửi được: thường do app chưa mở, chưa cho phép hoặc chưa đăng nhập.
+
+Quay lại app, dán link. Dòng dưới ô link ghi **Sẽ dùng cookie** là đúng (tên trang trong ảnh là trang mẫu):
+
+<img src="images/cookie-4.png" width="640" alt="Dòng Sẽ dùng cookie hiện dưới ô link">
+
+### Giữ an toàn
+
+- **Ai có cookie là vào được tài khoản của bạn.** Cookie chỉ lưu trên máy bạn, trong thư mục `data`. Đừng gửi thư mục đó cho ai, kể cả khi nhờ sửa lỗi.
+- Nên dùng tài khoản phụ: tải quá nhiều có thể khiến trang khoá tài khoản.
+- Không dùng nữa thì bấm **Xóa** ở mục Cookie đăng nhập. Lỡ để lộ thì đăng xuất khỏi trang đó và đổi mật khẩu.
+
+## Khi gặp lỗi
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| Báo cần đăng nhập | Gửi cookie của trang đó, rồi tải lại |
+| Đã gửi cookie mà vẫn đòi đăng nhập | Cookie hết hạn: đăng nhập lại ở trang đó, bấm nút tiện ích lần nữa |
+| Nút tiện ích hiện dấu ! | Kiểm tra cửa sổ Video Tool còn mở không, rồi bấm lại |
+| Tiện ích biến mất | Thư mục tiện ích đã bị xoá hoặc chuyển chỗ: làm lại bước 1 và 2 |
+| Báo có khoá bản quyền (DRM) | Netflix, Disney+ và các trang tương tự không tải được |
+
+Muốn gỡ app: tắt app rồi xoá cả thư mục, nhớ chép video ra trước.
+
+Báo lỗi ở mục [Issues](https://github.com/madu2116/video-tool-windows/issues). Đừng dán cookie, mật khẩu hay link riêng tư vào đó, vì ai cũng đọc được.
+
+## Giấy phép
+
+Dùng miễn phí, và được chia sẻ file zip gốc còn nguyên vẹn. Không được dịch ngược app, không được đưa mã hay file của app vào công cụ AI, không được sửa rồi phát hành lại hoặc bán. Đọc đủ ở [LICENSE.txt](LICENSE.txt).
+
+Chỉ tải video của bạn hoặc video bạn được phép tải.
+
+Phần mềm bên thứ ba đi kèm giữ giấy phép riêng: Python (PSF), Deno (MIT), các thư viện Python trong thư mục `libs`, và FFmpeg 9.0 bản full của [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) (GPL-3.0, mã nguồn ở [ffmpeg.org](https://ffmpeg.org/releases/ffmpeg-9.0.tar.xz)).

@@ -1,0 +1,63 @@
+VIDEO TOOL - GIẤY PHÉP SỬ DỤNG
+Bản quyền (c) 2026 Madu. Giữ mọi quyền.
+
+Dùng app nghĩa là bạn đồng ý với các điều dưới đây. Không đồng ý thì đừng dùng và hãy xoá app.
+
+1. BẠN ĐƯỢC
+- Dùng app miễn phí trên máy của bạn.
+- Chia sẻ file zip gốc, còn nguyên vẹn, không thu tiền, kèm giấy phép này.
+
+2. BẠN KHÔNG ĐƯỢC, nếu chưa có văn bản đồng ý của tác giả
+- Dịch ngược, giải mã, phân tích mã nguồn của app, hoặc dựng lại app từ mã đó.
+- Đưa mã nguồn hay file của app vào công cụ AI (chatbot, trợ lý viết code, agent, mô hình ngôn ngữ, dịch vụ tương tự)
+  để phân tích, giải thích, dịch ngược, viết lại, sao chép hoặc làm ra sản phẩm tương tự.
+- Dùng mã nguồn hay file của app để huấn luyện, tinh chỉnh hoặc đánh giá mô hình AI, hoặc đưa vào bộ dữ liệu cho việc đó.
+- Sửa app rồi phát hành lại, bán, cho thuê, hoặc xoá thông tin bản quyền.
+File mã đọc được trong gói này không có nghĩa là mã nguồn mở.
+Hỏi AI về cách dùng app hoặc về dòng báo lỗi hiện trên màn hình thì được.
+
+3. PHẦN CỦA BÊN THỨ BA
+Điều 1 và 2 chỉ áp dụng cho phần do tác giả viết: VideoTool.exe, "Mo Video Tool.vbs" và thư mục app.
+Các phần trong thư mục python, libs, bin (Python, yt-dlp, Playwright, FFmpeg, Deno và các thư viện khác) giữ giấy phép
+riêng của chúng, và giấy phép này không giới hạn quyền mà các giấy phép đó cho bạn.
+FFmpeg theo GPL-3.0 (bin\LICENSE-ffmpeg.txt), chạy như một chương trình riêng.
+
+4. TRÁCH NHIỆM
+Chỉ tải video của bạn hoặc video bạn được phép tải. Bạn tự chịu trách nhiệm về nội dung mình tải và tài khoản mình dùng.
+App được cung cấp nguyên trạng, không bảo hành. Trong phạm vi luật cho phép, tác giả không chịu trách nhiệm về thiệt hại
+phát sinh từ việc dùng app.
+
+5. CHẤM DỨT
+Vi phạm điều 2 thì quyền sử dụng chấm dứt ngay, và bạn phải xoá mọi bản sao của app.
+Điều nào trái với quyền mà luật bắt buộc dành cho bạn thì điều đó không áp dụng, các điều còn lại vẫn có hiệu lực.
+
+Bản tiếng Việt là bản chính. Bản tiếng Anh dưới đây để tham khảo.
+
+----------------------------------------------------------------------
+
+VIDEO TOOL - LICENSE
+Copyright (c) 2026 Madu. All rights reserved.
+
+By using this app you agree to these terms. If you do not agree, do not use it and delete it.
+
+1. YOU MAY use the app free of charge on your own computers, and share the original, unmodified zip at no charge with this
+   license included.
+
+2. YOU MAY NOT, without the author's written permission:
+- reverse engineer, decompile or analyze the app's source code, or rebuild the app from it;
+- submit the app's source code or files to any AI tool (chatbot, coding assistant, agent, language model or similar service)
+  to analyze, explain, reverse engineer, rewrite, copy or build a similar product;
+- use the app's source code or files to train, fine-tune or evaluate AI models, or include them in a dataset for that;
+- modify and redistribute, sell or rent the app, or remove copyright notices.
+Readable code in this package does not make it open source.
+You may ask an AI how to use the app or what an on-screen error message means.
+
+3. THIRD-PARTY PARTS. Sections 1 and 2 cover only the author's own work: VideoTool.exe, "Mo Video Tool.vbs" and the app
+   folder. Everything in the python, libs and bin folders keeps its own license, and nothing here limits the rights those
+   licenses give you. FFmpeg is GPL-3.0 (bin\LICENSE-ffmpeg.txt) and runs as a separate program.
+
+4. NO WARRANTY. Download only videos you own or are allowed to download. You are responsible for what you download and the
+   accounts you use. The app is provided "as is". To the extent the law allows, the author is not liable for any damages.
+
+5. TERMINATION. Breaking section 2 ends your right to use the app at once, and you must delete all copies. A term that
+   conflicts with rights the law guarantees you does not apply; the rest stays in effect.
