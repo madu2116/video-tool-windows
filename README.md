@@ -8,6 +8,7 @@ Máy cần có: Windows 10 hoặc 11 bản 64-bit, Microsoft Edge hoặc Chrome,
 
 - [Mở app](#mở-app)
 - [Tải video](#tải-video)
+- [Tải nhiều video từ một trang](#tải-nhiều-video-từ-một-trang)
 - [Trang bắt đăng nhập: gửi cookie](#trang-bắt-đăng-nhập-gửi-cookie)
 - [Cập nhật](#cập-nhật)
 - [Khi gặp lỗi](#khi-gặp-lỗi)
@@ -37,9 +38,23 @@ Windows cảnh báo vì app chưa có chữ ký số. Chỉ bấm cho chạy v�
 
 1. Dán link vào ô, bấm **Tải video**. Dán được nhiều link một lúc.
 2. Xong thì xem ngay ở mục **Video mới tải**, hoặc bấm **Mở thư mục video** ở cửa sổ nhỏ. File nằm trong `data\downloads\public` của thư mục app.
-3. Dùng xong bấm **Tắt Video Tool**. Chỉ đóng trang web thì app vẫn chạy.
+3. Dùng xong bấm **Tắt Video Tool**. Chỉ đóng trang web thì app vẫn chạy. Tắt khi đang tải thì lần mở sau app tự tải tiếp (từ bản 1.1.0).
 
 <img src="images/dan-link.png" width="640" alt="Ô dán link và nút Tải video">
+
+Dán lại link của video đã có thì app hỏi trước khi tải thêm bản nữa.
+
+## Tải nhiều video từ một trang
+
+Có từ bản 1.1.0.
+
+1. Bấm **Tải nhiều từ một trang**, dán link kênh, danh sách phát hoặc trang có nhiều video, rồi bấm **Tìm video**.
+2. Tick những video muốn lấy, hoặc bấm **Chọn tất cả**. Video đã có trong máy ghi **Đã tải** và không được chọn sẵn.
+3. Bấm nút tải. App tải 4 video cùng lúc, các video còn lại chờ tới lượt.
+
+Mỗi lần tìm được tối đa 300 video. Có trang app không liệt kê được: khi đó dán link từng video.
+
+<img src="images/tai-nhieu.png" width="640" alt="Danh sách video tìm được trong trang, có ô tick, nhãn Đã tải và nút tải">
 
 ## Trang bắt đăng nhập: gửi cookie
 
