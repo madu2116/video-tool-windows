@@ -50,6 +50,7 @@ Dán lại link của video đã có thì app hỏi trước khi tải thêm b�
 Có từ bản 1.1.0.
 
 1. Bấm **Tải nhiều từ một trang**, dán link kênh, danh sách phát hoặc trang có nhiều video, rồi bấm **Tìm video**.
+   Dán nhầm link kênh vào chế độ thường cũng không sao: từ bản 1.2.1, app nhận ra và gợi ý nút **Chọn video**.
 2. Tick những video muốn lấy, hoặc bấm **Chọn tất cả**. Video đã có trong máy ghi **Đã tải** và không được chọn sẵn.
 3. Bấm nút tải. App tải 4 video cùng lúc, các video còn lại chờ tới lượt.
 
