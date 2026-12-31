@@ -29,17 +29,17 @@ Máy cần có: Windows 10 hoặc 11 bản 64-bit, Microsoft Edge hoặc Chrome,
 
 Bảng xanh không có nút **Run anyway** là máy đang bật Smart App Control: dùng cách 2. Nếu máy ẩn đuôi file, hai file hiện tên là `VideoTool` và `Mo Video Tool`.
 
-3. Trang tải video tự mở trong trình duyệt. Cứ để cửa sổ nhỏ này mở trong lúc dùng:
+3. Trang tải video tự mở trong trình duyệt. Lần đầu có thể mất khoảng một phút.
 
-<img src="images/cua-so.png" width="398" alt="Cửa sổ Video Tool với ba nút: Mở trang tải video, Mở thư mục video, Tắt Video Tool">
+App chạy ngầm, không có cửa sổ. Lỡ đóng trang thì bấm biểu tượng Video Tool cạnh đồng hồ để mở lại. Không thấy biểu tượng thì bấm mũi tên **^** ở góc phải thanh tác vụ; kéo nó ra cạnh đồng hồ thì nó luôn hiện.
 
 Windows cảnh báo vì app chưa có chữ ký số. Chỉ bấm cho chạy với file tải từ trang này. Mã SHA-256 của file zip nằm ở trang [Releases](https://github.com/madu2116/video-tool-windows/releases).
 
 ## Tải video
 
 1. Dán link vào ô, bấm **Tải video**. Dán được nhiều link một lúc, hoặc kéo thả link và file `.txt` chứa link vào trang.
-2. Xong thì xem ngay ở mục **Video mới tải**, hoặc bấm **Mở thư mục video** ở cửa sổ nhỏ. File nằm trong `data\downloads\public` của thư mục app.
-3. Dùng xong bấm **Tắt Video Tool**. Chỉ đóng trang web thì app vẫn chạy. Tắt khi đang tải thì lần mở sau app tự tải tiếp (từ bản 1.1.0).
+2. Xong thì xem ngay ở mục **Video mới tải**, hoặc bấm **Mở thư mục video** ở cùng mục đó. File nằm trong `data\downloads\public` của thư mục app.
+3. Dùng xong bấm **Tắt app** ở góc trên trang, hoặc bấm chuột phải vào biểu tượng cạnh đồng hồ rồi chọn **Thoát**. Chỉ đóng trang web thì app vẫn chạy. Tắt khi đang tải thì lần mở sau app tự tải tiếp (từ bản 1.1.0).
 
 <img src="images/dan-link.png" width="640" alt="Ô dán link và nút Tải video">
 
@@ -115,7 +115,7 @@ Quay lại app, dán link. Dòng dưới ô link ghi **Sẽ dùng cookie** là �
 
 ## Cập nhật
 
-Khi mở, app tự hỏi trang này xem có bản mới không. Có thì trang tải video và cửa sổ nhỏ hiện nút **Cập nhật**: bấm một lần, app tải phần đã đổi rồi tự mở lại. Video và cookie giữ nguyên. Đang tải video thì app chờ tải xong mới cập nhật.
+Khi mở, app tự hỏi trang này xem có bản mới không. Có thì trang tải video hiện nút **Cập nhật**: bấm một lần, app tải phần đã đổi rồi tự mở lại. Video và cookie giữ nguyên. Đang tải video thì app chờ tải xong mới cập nhật.
 
 **Đang dùng bản 1.0.0:** bản đó chưa có nút Cập nhật, nên cần tải lại file zip một lần. Tắt app cũ, giải nén bản mới vào thư mục khác, rồi chuyển thư mục `data` từ thư mục cũ sang thư mục mới để giữ video và cookie.
 
@@ -126,7 +126,7 @@ Khi mở, app tự hỏi trang này xem có bản mới không. Có thì trang t
 | Không hiểu lỗi, cần giúp | Bấm **Copy lỗi** ở video đó rồi dán vào ô chat **Nhắn Madu**. Nội dung không có link, tên video hay đường dẫn |
 | Báo cần đăng nhập | Gửi cookie của trang đó, rồi tải lại |
 | Đã gửi cookie mà vẫn đòi đăng nhập | Cookie hết hạn: đăng nhập lại ở trang đó, bấm nút tiện ích lần nữa |
-| Nút tiện ích hiện dấu ! | Kiểm tra cửa sổ Video Tool còn mở không, rồi bấm lại |
+| Nút tiện ích hiện dấu ! | App chưa chạy: mở lại Video Tool, rồi bấm lại |
 | Tiện ích biến mất | Thư mục tiện ích đã bị xoá hoặc chuyển chỗ: làm lại bước 1 và 2 |
 | Báo có khoá bản quyền (DRM) | Netflix, Disney+ và các trang tương tự không tải được |
 
