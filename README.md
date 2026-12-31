@@ -78,9 +78,9 @@ Bước 1 đến 3 chỉ làm một lần.
 
 ### Bước 1. Tải tiện ích từ chính app
 
-Ở trang tải video, kéo tới mục **Cookie đăng nhập**, bấm **Cách gửi cookie**, rồi bấm **Tải tiện ích**. Giải nén vào một thư mục cố định. Đừng xoá hay chuyển thư mục đó, vì trình duyệt chạy tiện ích từ đấy.
+Ở trang tải video, kéo tới mục **Tiện ích cho Chrome và Edge**, bấm **Tải tiện ích**. Bản 1.2.0 trở về trước: nút này nằm trong **Cookie đăng nhập**, **Cách gửi cookie**. Giải nén vào một thư mục cố định. Đừng xoá hay chuyển thư mục đó, vì trình duyệt chạy tiện ích từ đấy.
 
-<img src="images/cookie-1.png" width="640" alt="Mục Cookie đăng nhập, link Tải tiện ích được khoanh đỏ">
+<img src="images/cookie-1.png" width="640" alt="Mục Tiện ích cho Chrome và Edge, nút Tải tiện ích được khoanh đỏ">
 
 ### Bước 2. Thêm tiện ích vào trình duyệt
 
