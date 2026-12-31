@@ -9,6 +9,7 @@ Máy cần có: Windows 10 hoặc 11 bản 64-bit, Microsoft Edge hoặc Chrome,
 - [Mở app](#mở-app)
 - [Tải video](#tải-video)
 - [Tải nhiều video từ một trang](#tải-nhiều-video-từ-một-trang)
+- [Tải mà không cần copy link](#tải-mà-không-cần-copy-link)
 - [Trang bắt đăng nhập: gửi cookie](#trang-bắt-đăng-nhập-gửi-cookie)
 - [Cập nhật](#cập-nhật)
 - [Khi gặp lỗi](#khi-gặp-lỗi)
@@ -55,6 +56,15 @@ Có từ bản 1.1.0.
 Mỗi lần tìm được tối đa 300 video. Có trang app không liệt kê được: khi đó dán link từng video.
 
 <img src="images/tai-nhieu.png" width="640" alt="Danh sách video tìm được trong trang, có ô tick, nhãn Đã tải và nút tải">
+
+## Tải mà không cần copy link
+
+Có từ bản 1.2.0. Dùng chung tiện ích với phần cookie: cài theo [bước 1 đến 3](#bước-1-tải-tiện-ích-từ-chính-app). App phải đang mở.
+
+- **Chuột phải:** bấm chuột phải vào trang hoặc link, chọn **Video Tool: Tải trang này** hoặc **Video Tool: Tải link này**. App tải ngầm, xong thì trình duyệt báo.
+- **Tự nhận diện video** (mặc định tắt): bấm chuột phải vào nút tiện ích, chọn **Tự nhận diện video** rồi đồng ý cấp quyền. Khi trang phát video, nút hiện số video thấy được. Bấm nút để chọn và tải.
+
+Đã cài tiện ích từ trước thì cần cập nhật bằng tay một lần: tải lại tiện ích trong app, giải nén đè lên thư mục cũ, rồi bấm nút tải lại ở trang tiện ích của trình duyệt.
 
 ## Trang bắt đăng nhập: gửi cookie
 
