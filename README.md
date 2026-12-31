@@ -37,7 +37,7 @@ Windows cảnh báo vì app chưa có chữ ký số. Chỉ bấm cho chạy v�
 
 ## Tải video
 
-1. Dán link vào ô, bấm **Tải video**. Dán được nhiều link một lúc.
+1. Dán link vào ô, bấm **Tải video**. Dán được nhiều link một lúc, hoặc kéo thả link và file `.txt` chứa link vào trang.
 2. Xong thì xem ngay ở mục **Video mới tải**, hoặc bấm **Mở thư mục video** ở cửa sổ nhỏ. File nằm trong `data\downloads\public` của thư mục app.
 3. Dùng xong bấm **Tắt Video Tool**. Chỉ đóng trang web thì app vẫn chạy. Tắt khi đang tải thì lần mở sau app tự tải tiếp (từ bản 1.1.0).
 
@@ -62,7 +62,11 @@ Mỗi lần tìm được tối đa 300 video. Có trang app không liệt kê �
 Có từ bản 1.2.0. Dùng chung tiện ích với phần cookie: cài theo [bước 1 đến 3](#bước-1-tải-tiện-ích-từ-chính-app). App phải đang mở.
 
 - **Chuột phải:** bấm chuột phải vào trang hoặc link, chọn **Video Tool: Tải trang này** hoặc **Video Tool: Tải link này**. App tải ngầm, xong thì trình duyệt báo.
-- **Tự nhận diện video** (mặc định tắt): bấm chuột phải vào nút tiện ích, chọn **Tự nhận diện video** rồi đồng ý cấp quyền. Khi trang phát video, nút hiện số video thấy được. Bấm nút để chọn và tải.
+- **Tự nhận diện video** (mặc định tắt): bấm chuột phải vào nút tiện ích, chọn **Tự nhận diện video** rồi đồng ý cấp quyền. Khi trang phát video, nút hiện số video thấy được. Bấm nút để chọn và tải:
+
+<img src="images/tien-ich.png" width="340" alt="Danh sách video tiện ích thấy trong trang, mỗi video có nút Tải">
+
+YouTube, Facebook và các mạng xã hội khác không hiện danh sách: mở đúng video cần tải rồi bấm **Tải trang này**. Bật tự nhận diện rồi thì nút gửi cookie nằm ở cuối danh sách này.
 
 Đã cài tiện ích từ trước thì cần cập nhật bằng tay một lần: tải lại tiện ích trong app, giải nén đè lên thư mục cũ, rồi bấm nút tải lại ở trang tiện ích của trình duyệt.
 
@@ -118,6 +122,7 @@ Khi mở, app tự hỏi trang này xem có bản mới không. Có thì trang t
 
 | Hiện tượng | Cách xử lý |
 |---|---|
+| Không hiểu lỗi, cần giúp | Bấm **Copy lỗi** ở video đó rồi dán vào ô chat **Nhắn Madu**. Nội dung không có link, tên video hay đường dẫn |
 | Báo cần đăng nhập | Gửi cookie của trang đó, rồi tải lại |
 | Đã gửi cookie mà vẫn đòi đăng nhập | Cookie hết hạn: đăng nhập lại ở trang đó, bấm nút tiện ích lần nữa |
 | Nút tiện ích hiện dấu ! | Kiểm tra cửa sổ Video Tool còn mở không, rồi bấm lại |
